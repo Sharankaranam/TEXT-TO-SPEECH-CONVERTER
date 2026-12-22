@@ -8,7 +8,8 @@ engine.setProperty('rate', 150)
 
 # Set the voice (optional)
 voices = engine.getProperty('voices')
-engine.setProperty('voice', voices[1].id) # Use the second voice in the list
+if len(voices) > 1:
+    engine.setProperty('voice', voices[1].id) # Use the second voice in the list
 
 # Get user input
 text = input("Enter the text you want to convert to speech: ")
